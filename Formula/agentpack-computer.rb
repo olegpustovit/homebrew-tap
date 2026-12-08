@@ -1,9 +1,9 @@
 class AgentpackComputer < Formula
   desc "Native macOS workspace for people and agents"
   homepage "https://github.com/olegpustovit/agentpack-computer"
-  url "https://github.com/olegpustovit/homebrew-tap/releases/download/agentpack-computer-v0.1.0/agentpack-computer-0.1.0-arm64-macos.tar.gz"
-  version "0.1.0"
-  sha256 "b1e4e106856641ba301fc201b2788180a5708548f5295035e7b39baea09035fb"
+  url "https://github.com/olegpustovit/homebrew-tap/releases/download/agentpack-computer-v0.1.1/agentpack-computer-0.1.1-arm64-macos.tar.xz"
+  version "0.1.1"
+  sha256 "ecc748c6fc55b53fcfd85b02921c0758969212f544c746fa1acb5d9356e78e5e"
 
   depends_on arch: :arm64
   depends_on macos: :tahoe
@@ -12,7 +12,7 @@ class AgentpackComputer < Formula
   skip_clean "libexec/AgentPack Computer.app"
 
   def install
-    libexec.install "AgentPack Computer.app"
+    system "/usr/bin/ditto", "--noclone", "--hfsCompression", "AgentPack Computer.app", libexec/"AgentPack Computer.app"
     pkgshare.install "licenses"
     bin.install "agentpack-computer-mcp"
     executable = libexec/"AgentPack Computer.app/Contents/MacOS/AgentPack Computer"
