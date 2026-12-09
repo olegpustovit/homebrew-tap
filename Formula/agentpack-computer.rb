@@ -1,9 +1,9 @@
 class AgentpackComputer < Formula
   desc "Native macOS workspace for people and agents"
   homepage "https://github.com/olegpustovit/agentpack-computer"
-  url "https://github.com/olegpustovit/homebrew-tap/releases/download/agentpack-computer-v0.1.5/agentpack-computer-0.1.5-arm64-macos.tar.xz"
-  version "0.1.5"
-  sha256 "97aa2a75fad8a44c1555a2394efd88a310c5985289f7f587dd038abee937e10a"
+  url "https://github.com/olegpustovit/homebrew-tap/releases/download/agentpack-computer-v0.2.0/agentpack-computer-0.2.0-arm64-macos.tar.xz"
+  version "0.2.0"
+  sha256 "34cca2df6f4f069b48f815208639ca76fdc05aafb127a05048f0cfc1cf779e93"
 
   depends_on arch: :arm64
   depends_on macos: :tahoe
