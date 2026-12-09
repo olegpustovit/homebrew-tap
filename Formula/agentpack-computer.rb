@@ -3,7 +3,7 @@ class AgentpackComputer < Formula
   homepage "https://github.com/olegpustovit/agentpack-computer"
   url "https://github.com/olegpustovit/homebrew-tap/releases/download/agentpack-computer-v0.2.0/agentpack-computer-0.2.0-arm64-macos.tar.xz"
   version "0.2.0"
-  sha256 "34cca2df6f4f069b48f815208639ca76fdc05aafb127a05048f0cfc1cf779e93"
+  sha256 "701495d90e86b5a3cab4827635f89e4834c90ecc76d1d7b4e2b6ae955dd72720"
 
   depends_on arch: :arm64
   depends_on macos: :tahoe
